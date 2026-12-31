@@ -1,0 +1,21 @@
+{"twins": {"160": "118", "161": "113", "162": "120"},
+ "older": [
+ {"id": "101", "title": "Timer keeps ringing after I close the recipe", "body": "Started a 10 minute timer in the pasta recipe, went back to the list, timer rings and there is no way to stop it.", "created": "2026-01-04"},
+ {"id": "104", "title": "Dark mode: ingredient list is black on black", "body": "Switch to dark theme and open any recipe. The ingredients cannot be read.", "created": "2026-01-06"},
+ {"id": "109", "title": "Import from website drops the last ingredient", "body": "Importing a recipe by link always loses the final line of the ingredient list. Tried three sites.", "created": "2026-01-11"},
+ {"id": "113", "title": "Crash when scaling a recipe to 0 servings", "body": "Set servings to 0. App closes. ZeroDivisionError in scaleServings", "created": "2026-01-15"},
+ {"id": "118", "title": "Shopping list doubles items after sync", "body": "Phone and tablet both signed in. After sync every item on the shopping list is there twice.", "created": "2026-01-21"},
+ {"id": "120", "title": "Photos upload sideways", "body": "Pictures taken in portrait are shown rotated by 90 degrees in the recipe.", "created": "2026-01-22"},
+ {"id": "125", "title": "Search does not find words with accents", "body": "Typing creme does not find Crème brûlée.", "created": "2026-01-29"},
+ {"id": "131", "title": "Cannot print a recipe longer than one page", "body": "The print view cuts off everything after the first page.", "created": "2026-02-02"},
+ {"id": "134", "title": "Grams and ounces mixed up when converting butter", "body": "Changing units to imperial turns 100 g butter into 100 oz.", "created": "2026-02-05"},
+ {"id": "140", "title": "Export to PDF has no pictures", "body": "The exported file shows empty boxes where the photos should be.", "created": "2026-02-09"},
+ {"id": "142", "title": "App forgets the language after an update", "body": "I use Dutch. After each update it is back to English.", "created": "2026-02-12"},
+ {"id": "147", "title": "Voice reading skips steps with numbers", "body": "Read aloud jumps over any step that starts with a number.", "created": "2026-02-15"},
+ {"id": "150", "title": "Meal plan shows the wrong week in January", "body": "Week 1 starts on the wrong Monday.", "created": "2026-02-17"},
+ {"id": "156", "title": "Items come back on the shopping list after I tick them off", "body": "I tick off milk in the shop, and at home it is on the list again. Two devices, sync is on.", "created": "2026-02-22"}],
+ "new": [
+ {"id": "160", "title": "Everything on my shopping list appears twice", "body": "Since I signed in on the tablet each item is on the list two times. Happens after every sync.", "created": "2026-02-25"},
+ {"id": "161", "title": "App closes when I change servings", "body": "Typed 0 by mistake in the servings box and the app closed. Log says ZeroDivisionError scaleServings.", "created": "2026-02-26"},
+ {"id": "162", "title": "Pictures turned on their side", "body": "I took a photo holding the phone upright. In the app it lies on its side.", "created": "2026-02-27"},
+ {"id": "163", "title": "Please add a way to share a recipe by QR code", "body": "It would help at our cooking class.", "created": "2026-02-28"}]}
